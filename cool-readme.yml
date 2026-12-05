@@ -1,0 +1,26 @@
+# Settings: https://github.com/pedrocatalao/github-cool-readme#settings
+user: SATYAMYADAV435
+
+show: [about, summary, languages, streaks]
+
+count:
+  private: true
+  orgs: true
+
+look:
+  style: floating
+  color: github
+  background: none
+
+cards:
+  about:
+    headline: "Hi, I'm *Satyam Yadav*"
+    lines:
+      - "Senior Automation Engineer at ABWcurious | Full Stack Developer"
+      - "I build production web apps and AI systems — TypeScript frontends, Python/FastAPI backends"
+      - "Learning AI agents and advanced frontend"
+    facts:
+      "Based in": "Navi Mumbai, India"
+      "Focus": "AI/ML and GenAI systems"
+  languages:
+    hide: [CSS, HTML]
